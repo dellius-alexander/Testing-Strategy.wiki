@@ -7,4 +7,3 @@ Our  team is tasked to find a solution to increasing the code's confidence befor
 * Methodologies:
 
 
-* CI/CD pipeline:
