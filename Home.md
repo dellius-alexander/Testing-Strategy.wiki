@@ -1,4 +1,4 @@
-#### Welcome to the Testing-Strategy wiki!
+## Welcome to the Testing-Strategy wiki!
 
 ### Scenario 1: Comprehensive Testing Strategy
 
