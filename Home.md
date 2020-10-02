@@ -1,6 +1,6 @@
 #### Welcome to the Testing-Strategy wiki!
 
-###Scenario 1: Comprehensive Testing Strategy
+### Scenario 1: Comprehensive Testing Strategy
 
 
 We are part of a team of Quality Engineers that are responsible for testing our company's
