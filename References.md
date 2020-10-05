@@ -5,7 +5,7 @@
 
 | Number  | Description | Reference |
 |---|---|---|
-|1   | Jenkins CI/CD Pipeline  | [Installing Jenkins](https://www.jenkins.io/doc/book/installing/#docker) <br/> [Using Jenkins](https://www.jenkins.io/doc/book/using/) <br/> [What is Jenkins Pipeline?](https://www.jenkins.io/doc/book/pipeline/#overview) <br/> [Using Docker with Pipeline](https://www.jenkins.io/doc/book/pipeline/docker/)  |
+|1   | Jenkins CI/CD Pipeline  | [Installing Jenkins](https://www.jenkins.io/doc/book/installing/#docker) <br/> [Using Jenkins](https://www.jenkins.io/doc/book/using/) <br/> [What is Jenkins Pipeline?](https://www.jenkins.io/doc/book/pipeline/#overview) <br/> [Using Docker with Pipeline](https://www.jenkins.io/doc/book/pipeline/docker/) <br/> [Jenkins on Google Cloud](https://cloud.google.com/jenkins) <br/> [Setting up Jenkins on Google Kubernetes Engine](https://cloud.google.com/solutions/jenkins-on-kubernetes-engine-tutorial) |
 |2   | How To Write Test Strategy Document (With Sample Test Strategy Template)  | https://www.softwaretestinghelp.com/writing-test-strategy-document-template/  |
 |3   | Test Strategy document is a high level document and is usually developed by a project manager. This document defines “Software Testing Approach” to achieve testing objectives. Test Strategy document is a static document meaning that it is not updated often. | [Test Strategy Templates](https://strongqa.com/qa-portal/testing-docs-templates/test-strategy)  |
 |4   |   |   |
