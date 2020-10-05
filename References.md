@@ -5,7 +5,7 @@
 
 | Number  | Description | Reference |
 |---|---|---|
-|1   | Jenkins Pipeline  | [Installing Jenkins](https://www.jenkins.io/doc/book/installing/#docker) <br/> [Using Jenkins](https://www.jenkins.io/doc/book/using/) <br/> [What is Jenkins Pipeline?](https://www.jenkins.io/doc/book/pipeline/#overview) <br/> [Using Docker with Pipeline](https://www.jenkins.io/doc/book/pipeline/docker/)  |
+|1   | Jenkins CI/CD Pipeline  | [Installing Jenkins](https://www.jenkins.io/doc/book/installing/#docker) <br/> [Using Jenkins](https://www.jenkins.io/doc/book/using/) <br/> [What is Jenkins Pipeline?](https://www.jenkins.io/doc/book/pipeline/#overview) <br/> [Using Docker with Pipeline](https://www.jenkins.io/doc/book/pipeline/docker/)  |
 |2   |   |   |
 |3   |   |   |
 |4   |   |   |
