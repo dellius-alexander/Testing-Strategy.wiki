@@ -6,9 +6,11 @@
 ### Repo: [Testing-Strategy](https://github.com/dellius-alexander/Testing-Strategy)
 
 ## Problem Statement: 
-Our team is tasked to find a solution to increasing the code's confidence before it reaches production. We have built a limited version of the product (Web, Mobile, or both). Applying testing strategies, methodologies, and appropriate automation that our team believes will increase new product features' confidence before we reach production. We have taken into consideration testing methods that can be used by our fellow cross-functional teammates without blocking their work in the future, and wherein the CI/CD pipeline those methods would best fit.
+Our team is tasked to find a solution to increasing the code's confidence before it reaches production. We have built a limited version of the product (Web, Mobile, or both). Applying testing strategies, methodologies, and appropriate automation that our team believes will increase new product features' confidence before we reach production. We have taken into consideration testing methods that can be used by our fellow cross-functional teammates without blocking their work in the future, and wherein the Continuous integration (CI) and continuous delivery (CD) pipeline those methods would best fit.
 
 ## Proposed Approach: 
+We have used Cypress (JavaScript) to conduct end-to-end testing of the web application frontend.  Cypress is an all-in-one testing framework, assertion library, with mocking and stubbing, all without Selenium.  Testing the application’s workflow from beginning to end. This method basically aims to replicate real user scenarios so that the system can be validated for integration and data integrity.  Using the agile methodology, each 
+
 Talk about what’s new about your approach, why will this be successful? This is where you actually figure out what you want to do and how.
 
 ## Impacts (Contributions and Risks): 
