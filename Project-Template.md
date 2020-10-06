@@ -12,7 +12,7 @@ Our team is tasked to find a solution to increasing the code's confidence before
 We have used Cypress (JavaScript) to conduct end-to-end testing of the web application frontend.  Cypress is an all-in-one testing framework, assertion library, with mocking and stubbing, all without Selenium.  Testing the application’s workflow from beginning to end. This method basically aims to replicate real user scenarios so that the system can be validated for integration and data integrity.  Using the agile methodology, each version will move from QA to production within the CI/CD pipeline.
 
 ## Impacts (Contributions and Risks): 
-This process automates the each version release from QA to production. With agile development, it will ensure that thorough testing is done to each version before implementation occurs. Each version will resolve the bugs/'Gotcha moments' as they come forward, and ensure that fewer incidents (if any) reach the users in production. 
+This process automates the each version release from QA to production. With agile development, it will ensure that thorough testing is done to each version before implementation occurs. Each version will resolve the bugs/'Gotcha moments' as they come forward, and ensure that fewer incidents (if any) reach the users in production. Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set). 
 
 Who cares? If you are successful, what difference will it make? this is really important for business pursuits, right? Discuss your impacts and the risks to the company if they take on this project.
 
