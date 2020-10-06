@@ -3,10 +3,10 @@
 
 ## Author: Jereka Mitchell, Rod Rodriguez, Dellius Alexander
 
-### Repo: https://github.com/dellius-alexander/Testing-Strategy
+### Repo: [Testing-Strategy](https://github.com/dellius-alexander/Testing-Strategy)
 
 ## Problem Statement: 
-What are you trying to do? Articulate your objectives using absolutely no jargon. If you're using the problem statements provided by MailChimp, this part should be easy. State in plain English, for a non-technical person, what you want to do. You can use the template provided by MailChimp (see content section in D2L) to create your own.
+Our team is tasked to find a solution to increasing the code's confidence before it reaches production. We have built a limited version of the product (Web, Mobile, or both). Applying testing strategies, methodologies, and appropriate automation that our team believes will increase new product features' confidence before we reach production. We have taken into consideration testing methods that can be used by our fellow cross-functional teammates without blocking their work in the future, and wherein the CI/CD pipeline those methods would best fit.
 
 ## Proposed Approach: 
 Talk about what’s new about your approach, why will this be successful? This is where you actually figure out what you want to do and how.
