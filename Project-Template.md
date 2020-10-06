@@ -3,6 +3,8 @@
 
 ## Author: Jereka Mitchell, Rod Rodriguez, Dellius Alexander
 
+### Repo: https://github.com/dellius-alexander/Testing-Strategy
+
 ## Problem Statement: 
 What are you trying to do? Articulate your objectives using absolutely no jargon. If you're using the problem statements provided by MailChimp, this part should be easy. State in plain English, for a non-technical person, what you want to do. You can use the template provided by MailChimp (see content section in D2L) to create your own.
 
