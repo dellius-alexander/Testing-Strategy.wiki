@@ -51,4 +51,10 @@ You have less time than I was hoping to give, so you’ll need to be proactive a
 
 
 ## Expected Progress & Outcomes: 
+Having successfully completed the project, we expect there to be a major decline to little or no bugs that make it to final production. We would have utilized Cypress to automate system tests, analyze code, perform end-to-end tests, and refractor code if necessary. 
+
+
+
+
+
 What are the mid-term and final "exams" to check for success? How would you test for success? This is where those User Personas come in and the test plan. When will you test and how?
