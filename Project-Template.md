@@ -9,19 +9,20 @@
 Our team is tasked to find a solution to increasing the code's confidence before it reaches production. We have built a limited version of the product (Web, Mobile, or both). Applying testing strategies, methodologies, and appropriate automation that our team believes will increase new product features' confidence before we reach production. We have taken into consideration testing methods that can be used by our fellow cross-functional teammates without blocking their work in the future, and wherein the Continuous integration (CI) and continuous delivery (CD) pipeline those methods would best fit.
 
 ## Proposed Approach: 
-We have used Cypress (JavaScript) to conduct end-to-end testing of the web application frontend.  Cypress is an all-in-one testing framework, assertion library, with mocking and stubbing, all without Selenium.  Testing the application’s workflow from beginning to end. This method basically aims to replicate real user scenarios so that the system can be validated for integration and data integrity.  Using the agile methodology, each version will move from QA to production within the CI/CD pipeline.
+We have used Cypress (JavaScript) to conduct end-to-end testing of the web application front-end.  Cypress is an all-in-one testing framework, assertion library, with mocking and stubbing, all without Selenium.  Testing the application’s workflow from beginning to end. This method basically aims to replicate real user scenarios so that the system can be validated for integration and data integrity.  Using the agile methodology, each version will move from QA to production within the CI/CD pipeline.
 
 ## Impacts (Contributions and Risks): 
-This process automates the each version release from QA to production. With agile development, it will ensure that thorough testing is done to each version before implementation occurs. Each version will resolve the bugs/'Gotcha moments' as they come forward, and ensure that fewer incidents (if any) reach the users in production. Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set).  
+This process automates each version release from QA to production. *With agile development, it will ensure that thorough testing is done to each version before implementation occurs. *Through agile development, various versions of the software are implemented. Each version will resolve the bugs/'Gotcha moments' as they come forward, and ensure that fewer incidents (if any) reach the users in production. Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set).  
 
-Who cares? If you are successful, what difference will it make? this is really important for business pursuits, right? Discuss your impacts and the risks to the company if they take on this project.
+//Who cares? If you are successful, what difference will it make? this is really important for business pursuits, right? Discuss your impacts and the //risks to the company if they take on this project.
+
 
 ## Tentative Project Schedule:
 You have less time than I was hoping to give, so you’ll need to be proactive and plan appropriately. Here’s a table you guys can fill in or at least give you an idea for making one of your own.
 
 
 
-| Week | Activities  | Who's Resposible  | Man Hours  |
+| Week | Activities  | Who's Responsible  | Man Hours  |
 |---|---|---|---|
 |  Week of Sep. 28 |   |   |   |
 | ""  |   |   |   |
