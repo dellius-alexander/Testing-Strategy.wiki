@@ -51,7 +51,7 @@ You have less time than I was hoping to give, so you’ll need to be proactive a
 
 
 ## Expected Progress & Outcomes: 
-Having successfully completed the project, we expect there to be a major decline to little or no bugs that make it to final production. To check for the success, we would have utilized Cypress to automate and perform end-to-end test, we will do code analyzations, and refractor code if necessary. 
+Having successfully completed the project, we expect there to be a major decline to no bugs that make it to final production. To check for the success, we would have utilized Cypress to automate and perform end-to-end test, we will do code analyzations, and refractor code if necessary. 
 
 
 
