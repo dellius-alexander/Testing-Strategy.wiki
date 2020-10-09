@@ -1,7 +1,5 @@
 ## Project References:
 
-##### Please number each reference.
-
 
 | Number  | Description | Reference |
 |---|---|---|
