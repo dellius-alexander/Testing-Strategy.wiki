@@ -10,5 +10,5 @@
 |5   | Continuous Integration (CI)  | 5.1 [Continuous Integration](https://www.thoughtworks.com/continuous-integration "https://www.thoughtworks.com/continuous-integration") <br/> 5.2 [Continuous Integration](https://en.wikipedia.org/wiki/Continuous_integration "https://www.thoughtworks.com/continuous-integration") |
 |6   | The Test Runner  | [The Test Runner](https://docs.cypress.io/guides/core-concepts/test-runner.html#Overview)  |
 |7   | Who uses Cypress?  | [Who uses Cypress?](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell#Who-uses-Cypress)  |
-|8   |   |   |
+|8   |Jenkins Pipeline Tutorial/CI/CD Pipeline Jenkins/Jenkins Tutorial/Devonshire Training | [ Jenkins Pipeline Tutorial/CI/CD Pipeline Jenkins/Jenkins Tutorial/Devonshire Training] (https://youtu.be/_fmX31VFbL8) |
 |9   |   |   |
