@@ -25,7 +25,7 @@ Upon failures the deployment is rolled back, corrections are made and redeployed
 This process automates each version release from QA to production. *With agile development, it will ensure that thorough testing is done to each version before implementation occurs. *Through agile development, various versions of the software are implemented. Each version will resolve the bugs/'Gotcha moments' as they come forward, and ensure that fewer incidents (if any) reach the users in production. Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set).  
 
 
-```<p style="background-color:#3f5270;">
+```
 Who cares? If you are successful, what difference will it make? this is really important for business 
 pursuits, right? Discuss your impacts and the risks to the company if they take on this project. 
 ```
@@ -34,7 +34,7 @@ pursuits, right? Discuss your impacts and the risks to the company if they take 
 ## Tentative Project Schedule:
 
 
-```<p style="background-color:#3f5270;">
+```
 You have less time than I was hoping to give, so you’ll need to be proactive and plan appropriately. 
 Here’s a table you guys can fill in or at least give you an idea for making one of your own.
 ```
