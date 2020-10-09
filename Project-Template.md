@@ -69,7 +69,8 @@ Here’s a table you guys can fill in or at least give you an idea for making on
 
 
 ## Expected Progress & Outcomes: 
-
+The expectations of the project is for there to be no bugs present in the web application and to ensure that, we would perform additional test after the initial unit and integration test that should examine the code. To deal with problems that make the web app susceptible to bugs such as different testing environments that support different packages, lack of accessibility through the web application, and overloading the production server.
+      To combat these problems we would check for success through the CI/CD pipeline. If a developer makes new versions of a software, we would use the CI/CD pipeline to automate  "mid-term" testing for each new version. Following that, our "final exam" testing would center around load and acceptance testing. For load testing, our continuous delivery environment would run checks to see the amount of user load our web application can actually handle processing. And, for acceptance testing, the cd pipeline would run test to make sure the web application is always "production ready". With the automation that CI/CD provides, we are able to frequently run test that will locate and handle bugs by seeing changes that were committed and identifying their source and then the test that run, eradicate them. Essentially, as a developer makes changes to the code, we automate test for them in a different environment before the changes make it to production. 
 
 
 ```
