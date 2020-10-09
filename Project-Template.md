@@ -31,7 +31,7 @@ Who cares? If you are successful, what difference will it make? this is really i
 ## Tentative Project Schedule:
 
 
-```
+```markdown
 You have less time than I was hoping to give, so you’ll need to be proactive and plan appropriately. Here’s a table you guys can fill in or at least give you an idea for making one of your own.
 ```
 
@@ -69,7 +69,7 @@ You have less time than I was hoping to give, so you’ll need to be proactive a
 
 
 
-```
+```markdown
 What are the mid-term and final "exams" to check for success? How would you test for success? This is where those User Personas come in and the test plan. When will you test and how?
 ```
 
