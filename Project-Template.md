@@ -20,14 +20,11 @@ This process automates each version release from QA to production. *With agile d
 
 //Who cares? If you are successful, what difference will it make? this is really important for business pursuits, right? Discuss your impacts and the //risks to the company if they take on this project.
 
-<<<<<<< HEAD
 
 
 
 
 Who cares? If you are successful, what difference will it make? this is really important for business pursuits, right? Discuss your impacts and the risks to the company if they take on this project.
-=======
->>>>>>> f812ec5ebc18d544c1c81338b060823cf404cc35
 
 ## Tentative Project Schedule:
 You have less time than I was hoping to give, so you’ll need to be proactive and plan appropriately. Here’s a table you guys can fill in or at least give you an idea for making one of your own.
@@ -63,7 +60,6 @@ You have less time than I was hoping to give, so you’ll need to be proactive a
 
 
 ## Expected Progress & Outcomes: 
-<<<<<<< HEAD
 What are the mid-term and final "exams" to check for success? How would you test for success? This is where those User Personas come in and the test plan. When will you test and how?
 
 ---
@@ -71,16 +67,9 @@ What are the mid-term and final "exams" to check for success? How would you test
 
 <!-- blank line -->
 <figure class="video_container">
-<iframe src="https://github.com/dellius-alexander/Testing-Strategy/wiki/References" frameborder="0" allowfullscreen="true" > 
-</iframe>
-
+    <iframe src="https://github.com/dellius-alexander/Testing-Strategy/wiki/References" 
+    width="50%" height="300px" position="center"
+    style="position: static; bottom: 150px; align-content: center"> 
+    </iframe>
+</figure>
 <!-- blank line -->
-=======
-Having successfully completed the project, we expect there to be a major decline to no bugs that make it to final production. To check for the success, we would have utilized Cypress to automate and perform end-to-end test, we will do code analyzations, and refractor code if necessary. 
-
-
-
-
-
-What are the mid-term and final "exams" to check for success? How would you test for success? This is where those User Personas come in and the test plan. When will you test and how?
->>>>>>> f812ec5ebc18d544c1c81338b060823cf404cc35
