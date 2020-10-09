@@ -28,10 +28,7 @@ Possible risks incurred for this project are the potential for bugs to reach pro
 
 
 
-```
-Who cares? If you are successful, what difference will it make? this is really important for business 
-pursuits, right? Discuss your impacts and the risks to the company if they take on this project. 
-```
+
 
 
 ## Tentative Project Schedule:
