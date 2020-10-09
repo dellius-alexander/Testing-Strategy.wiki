@@ -10,9 +10,11 @@ Our team is tasked to find a solution to increasing the code's confidence before
 
 ## Proposed Approach: 
 
-We have used Cypress (JavaScript) to conduct end-to-end testing of the web application front-end. And, we are taking an approach that will utilize it to protect the web application from bugs through testing measures that will take place before it reaches production. Cypress is a Javascript centered, end-to-end testing framework, and contains a behavior/test driven development library that provides automation testing without the need for Selenium. 
+We have used Cypress (JavaScript) to conduct end-to-end testing of the web application front-end. And, we are taking an approach that will utilize it to protect the web application from bugs through testing measures that will take place before it reaches production. Cypress is a Javascript centered, end-to-end testing framework, and contains a behavior/test driven development library that provides automation testing without the need for Selenium. [[7]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References)
 
-Our goal is to utilize continuous integration (CI) of development code and perform testing on the application’s workflow from beginning to end with Cypress. Each integration can be verified by an automated build and automated tests. We are able to perform these functions without interfering with our team's work because Cypress allows the application to be visible at all times and has a free and open-source testrunner. 
+“Continuous Integration doesn’t get rid of bugs, but it does make them dramatically easier to find and remove.” [[5.1]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References)
+
+Our goal is to utilize continuous integration (CI) of development code and perform testing on the application’s workflow from beginning to end.  [[5.1,2]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References) Using Cypress to help accomplish our goal to reduce with Cypress. Each integration can be verified by an automated build and automated tests. We are able to perform these functions without interfering with our team's work because Cypress allows the application to be visible at all times and has a free and open-source testrunner.  [[6]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References)
 
 This approach allows us to perform continuous delivery (CD) of new commits to the pipeline for testing and/or deployment. CD is an automated expression of your process for getting software from version control right through to your users and customers. Every change to our software (committed in source control) goes through a complex process on its way to being released. This process involves building the software in a reliable and repeatable manner, as well as progressing the built software (called a "build") through multiple stages of testing (e.g., manual, automated, and load testing) and finally to deployment. **[[1]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References)**
 
@@ -20,7 +22,7 @@ Our method aims to replicate real user scenarios, so that the application can be
 
 ## Impacts (Contributions and Risks): 
 
-This process automates each version release from QA to production. *With agile development, it will ensure that thorough testing is done to each version before implementation occurs. *Through agile development, various versions of the software are implemented. Each version will resolve the bugs/'Gotcha moments' as they come forward, and ensure that fewer incidents (if any) reach the users in production. Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set).  
+This process automates each version release from QA to production. With agile development, it will ensure that thorough testing is done to each version before implementation occurs. Through agile development, various versions of the software are implemented. Each stage of the CI/CD process will allow us to find and fix bugs (i.e., Gotcha moments) quickly as they come forward, and ensure that fewer incidents (if any) reach the users/customers in production. Possible risks incurred for this project are the potential for bugs to reach production even after end-to-end testing (original problem set).  
 
 
 ```
