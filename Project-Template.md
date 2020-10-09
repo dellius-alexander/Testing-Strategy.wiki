@@ -31,9 +31,9 @@ Who cares? If you are successful, what difference will it make? this is really i
 ## Tentative Project Schedule:
 
 
-```markdown
+<p style="background-color= gray;">
 You have less time than I was hoping to give, so you’ll need to be proactive and plan appropriately. Here’s a table you guys can fill in or at least give you an idea for making one of your own.
-```
+</p>
 
 
 
@@ -47,7 +47,7 @@ You have less time than I was hoping to give, so you’ll need to be proactive a
 | "" |   |   |   |
 |  Oct. 11 | Proposal Due  |   |   |
 | Week of Oct. 12  |   |   |   |
-| "" | Setup Jenkins/Plugins/  | Dellius Alexander  | TBA  |
+| "" | Setup Jenkins/Plugins  | Dellius Alexander  | TBA  |
 | ""  |   |   |   |
 | Week of Oct. 19  |   |   |   |
 | "" | Setup Pipeline to intergrate github repo, to build and run prelim-test | Dellius Alexander  | TBA  |
@@ -69,9 +69,9 @@ You have less time than I was hoping to give, so you’ll need to be proactive a
 
 
 
-```markdown
+<p style="background-color= gray;">
 What are the mid-term and final "exams" to check for success? How would you test for success? This is where those User Personas come in and the test plan. When will you test and how?
-```
+</p>
 
 ---
 ## References
