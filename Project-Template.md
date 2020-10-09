@@ -20,7 +20,13 @@ Our method aims to replicate real user scenarios, so that the application can be
 
 ## Impacts (Contributions and Risks): 
 
-This process automates each version release from QA to production. *With agile development, it will ensure that thorough testing is done to each version before implementation occurs. *Through agile development, various versions of the software are implemented. Each version will resolve the bugs/'Gotcha moments' as they come forward, and ensure that fewer incidents (if any) reach the users in production. Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set).  
+This process automates each version release from QA to production. *With agile development, it will ensure that thorough testing is done to each version before implementation occurs. *Through agile development, various versions of the software are implemented. Each version will resolve the bugs/'Gotcha moments' as they come forward, and ensure that fewer incidents (if any) reach the users in production. Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set). 
+
+
+**Revision
+With agile development, numerous versions will be tested and released throughout the scheduled testing period. Each version will resolve potential bugs as they are found and avoid them reaching the user(s). Both developers and users will benefit in terms of catching the big issues (developers) and having a flawless user experience (user). 
+From a business standpoint, this will decrease conflicts in the software as well as the cost of maintenance going forward. 
+Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set). 
 
 
 ```
