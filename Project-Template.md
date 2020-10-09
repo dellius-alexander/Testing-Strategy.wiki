@@ -66,10 +66,8 @@ What are the mid-term and final "exams" to check for success? How would you test
 ## References
 
 <!-- blank line -->
-<figure class="video_container">
     <iframe src="https://github.com/dellius-alexander/Testing-Strategy/wiki/References" 
     width="50%" height="300px" position="center"
     style="position: static; bottom: 150px; align-content: center"> 
     </iframe>
-</figure>
 <!-- blank line -->
