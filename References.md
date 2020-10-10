@@ -11,4 +11,4 @@
 |6   | The Test Runner  | [The Test Runner](https://docs.cypress.io/guides/core-concepts/test-runner.html#Overview)  |
 |7   | Who uses Cypress?  | [Who uses Cypress?](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell#Who-uses-Cypress)  |
 |8   |Jenkins Pipeline Tutorial/CI/CD Pipeline Jenkins/Jenkins Tutorial/Devonshire Training | [Tutorial video for using Jenkins and information on the CI/CD Pipeline] (https://youtu.be/_fmX31VFbL8)
-|9   | How Effective is Agile Software Development Methodology  |   |
+|9   | How Effective is Agile Software Development Methodology  | [Agile Development](https://www.qsstechnosoft.com/effective-agile-software-development-methodology)  |
