@@ -1,7 +1,7 @@
 ## Project References:
 
 
-| Number  | Description | Reference |
+| \#  | Description | Reference |
 |---|---|---|
 |1   | 1.1 Installing Jenkins <br/> 1.2 Using Jenkins <br/> 1.3 What is Jenkins Pipeline? <br/> 1.4 Using Docker with Pipeline <br/> 1.5 Jenkins on Google Cloud <br/> 1.6 Setting up Jenkins on Google Kubernetes Engine <br/>  | 1.1 https://www.jenkins.io/doc/book/installing/#docker   <br/> 1.2 https://www.jenkins.io/doc/book/using/  <br/> 1.3 https://www.jenkins.io/doc/book/pipeline/#overview  <br/> 1.4 https://www.jenkins.io/doc/book/pipeline/docker/  <br/> 1.5 https://cloud.google.com/jenkins  <br/> 1.6 https://cloud.google.com/solutions/jenkins-on-kubernetes-engine-tutorial  |
 |2   | How To Write Test Strategy Document (With Sample Test Strategy Template)  | https://www.softwaretestinghelp.com/writing-test-strategy-document-template/  |
