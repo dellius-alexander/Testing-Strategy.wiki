@@ -5,7 +5,10 @@
 
 ### Repo: *[Testing-Strategy](https://github.com/dellius-alexander/Testing-Strategy)*
 
+---
+
 ## Problem Statement: 
+
 Our team is tasked to find a solution to increasing the code's confidence before it reaches production. We have built a limited version of the product (Web, Mobile, or both). Applying testing strategies, methodologies, and appropriate automation that our team believes will increase new product features' confidence before we reach production. We have taken into consideration testing methods that can be used by our fellow cross-functional teammates without blocking their work in the future, and wherein the Continuous integration (CI) and continuous delivery (CD) pipeline those methods would best fit.
 
 ## Proposed Approach: 
@@ -26,15 +29,7 @@ With agile development, numerous versions will be tested and released throughout
 Possible risks incurred for this project are the potential for bugs to reach production even after end to end testing (original problem set). The rewards for this project heavily outweigh the risks in terms of how maintenance/costs moving forward will be impacted with fewer bugs/errors.
 
 
-
-
-
-
-
 ## Tentative Project Schedule:
-
-
-
 
 ---
 
@@ -48,17 +43,18 @@ Possible risks incurred for this project are the potential for bugs to reach pro
 | "" |   |   |   |
 |  Oct. 11 | Proposal Due  |   |   |
 | Week of Oct. 12  |   |   |   |
-| "" | Setup Jenkins/Plugins  | Dellius Alexander  | TBA  |
+| 10/16/2020| Setup Jenkins to run on kubernetes/docker  | Dellius Alexander  | TBA  |
 | ""  |   |   |   |
 | Week of Oct. 19  |   |   |   |
-| "" | Setup Pipeline to intergrate github repo, to build and run prelim-test | Dellius Alexander  | TBA  |
+| 10/23/2020 | Setup Pipeline to intergrate github repo, to build and run sample tests; integrate cypress and test scripts from team | Dellius Alexander  | TBA  |
 | ""  |   |   |   |
 | Week of Oct. 26  |   |   |   |
-| "" | Setup Pipeline to deploy to production test server | Dellius Alexander  | TBA  |
-| ""  |   |   |   |
+| 10/27/2020 | Do mock presentations and work out the bugs | All Team Members | TBA  |
+|     |   |   |   |
 |  Oct. 30 | Mock Presentation (via Teams)  |  All Team Members |   |
 | Week of Nov. 02  |   |   |   |
-| ""  |   |   |   |
+| 11/04/2020  |  Review feedback and make necessary changes | All Team Members  | TBA  |
+| 11/06/2020  | Do mock demo  | All Team Members  | TBA  |
 | ""  |   |   |   |
 | Week of Nov. 09  |   |   |   |
 | ""  |   |   |   |
