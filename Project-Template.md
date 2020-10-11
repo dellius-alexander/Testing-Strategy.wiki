@@ -51,7 +51,7 @@ Possible risks incurred for this project are the potential for bugs to reach pro
 | 10/23/2020 | Setup Pipeline to intergrate github repo, to build and run sample tests; integrate cypress and test scripts from team | Dellius Alexander  | TBA  |
 | ""  |   |   |   |
 | Week of Oct. 26  |   |   |   |
-| 10/26/2020  | Identifying changes committed | Jereka Mitchel  | 2 hours  |
+| 10/26/2020  | Identifying changes committed and monitor their performance| Jereka Mitchell | 2 hours  |
 | 10/26/2020  | Automate tests in new environment  | Rod Rodriguez  | 3 hours  |
 | 10/27/2020 | Do mock presentations and work out the bugs | All Team Members | TBA  |
 |     |   |   |   |
