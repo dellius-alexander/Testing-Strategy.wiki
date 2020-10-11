@@ -34,10 +34,6 @@ Possible risks incurred for this project are the potential for bugs to reach pro
 ## Tentative Project Schedule:
 
 
-```
-You have less time than I was hoping to give, so you’ll need to be proactive and plan appropriately. 
-Here’s a table you guys can fill in or at least give you an idea for making one of your own.
-```
 
 
 ---
@@ -76,10 +72,6 @@ The expectations of the project is for there to be no bugs present in the web ap
         If a developer makes new versions of a software, we would use the CI/CD pipeline to automate "mid-term" testing for each new version. Following that, our "final exam" testing would center around load and acceptance testing. For load testing, our continuous delivery environment would run checks to see the amount of user load our web application can actually handle processing. And, for acceptance testing, the CD pipeline would run test to make sure the web application is always "production ready". With the automation that CI/CD provides, we are able to frequently run test that will locate and handle bugs by seeing changes that were committed and identifying their source and then the tests that run eradicates them. Essentially, as a developer makes changes to the code, we automate test for them in a different environment before the changes make it to production. 
 
 
-```
-What are the mid-term and final "exams" to check for success? How would you test for success? 
-This is where those User Personas come in and the test plan. When will you test and how?
-```
 
 ---
 ## References
