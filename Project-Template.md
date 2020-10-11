@@ -15,7 +15,7 @@ Our team is tasked to find a solution to increasing the code's confidence before
 
 We have used Cypress (JavaScript) to conduct end-to-end testing of the web application front-end. And, we are taking an approach that will utilize it to protect the web application from bugs through testing measures that will take place before it reaches production. Cypress is a Javascript centered, end-to-end testing framework, and contains a behavior/test driven development library that provides automation testing without the need for Selenium. [[7]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References)
 
-<strong>“Continuous Integration doesn’t get rid of bugs, but it does make them dramatically easier to find and remove.”</strong> [[5.1]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References)
+<strong>“Continuous Integration doesn’t get rid of bugs, but it does make them dramatically easier to find and remove.”</strong> — Martin Fowler, Chief Scientist, ThoughtWorks [[5.1]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References)
 
 Our goal is to utilize continuous integration (CI) of development code and perform testing on the application’s workflow from beginning to end.  [[5.1,2]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References) Using Cypress to help accomplish our goal to reduce with Cypress. Each integration can be verified by an automated build and automated tests. We are able to perform these functions without interfering with our team's work because Cypress allows the application to be visible at all times and has a free and open-source testrunner.  [[6]](https://github.com/dellius-alexander/Testing-Strategy/wiki/References)
 
