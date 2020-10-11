@@ -44,11 +44,15 @@ Possible risks incurred for this project are the potential for bugs to reach pro
 |  Oct. 11 | Proposal Due  |   |   |
 | Week of Oct. 12  |   |   |   |
 | 10/16/2020| Setup Jenkins to run on kubernetes/docker  | Dellius Alexander  | TBA  |
-| ""  |   |   |   |
+| 10/16/2020  | Code Analysis  | Rod Rodriguez  | 2 hours  |
 | Week of Oct. 19  |   |   |   |
+| 10/19/2020  | Web application updates  | Jereka Mitchell  | 3 hours  |
+| 10/20/2020  | Load/Unit tests  | Rod Rodriguez  | 3 hours  |
 | 10/23/2020 | Setup Pipeline to intergrate github repo, to build and run sample tests; integrate cypress and test scripts from team | Dellius Alexander  | TBA  |
 | ""  |   |   |   |
 | Week of Oct. 26  |   |   |   |
+| 10/26/2020  | Identifying changes committed | Jereka Mitchel  | 2 hours  |
+| 10/26/2020  | Automate tests in new environment  | Rod Rodriguez  | 3 hours  |
 | 10/27/2020 | Do mock presentations and work out the bugs | All Team Members | TBA  |
 |     |   |   |   |
 |  Oct. 30 | Mock Presentation (via Teams)  |  All Team Members |   |
