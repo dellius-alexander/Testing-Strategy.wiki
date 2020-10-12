@@ -59,7 +59,7 @@ Possible risks incurred for this project are the potential for bugs to reach pro
 | Week of Nov. 02  |   |   |   |
 | 11/04/2020  |  Review feedback and make necessary changes | All Team Members  | TBA  |
 | 11/06/2020  | Do mock demo  | All Team Members  | TBA  |
-| ""  |   |   |   |
+|   |   |   |   |
 | Week of Nov. 09  |   |   |   |
 | 11/10/2020  | Program Refinement  | All Team Members  | TBA  |
 |   |   |   |   |
