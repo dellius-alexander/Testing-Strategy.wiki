@@ -61,8 +61,8 @@ Possible risks incurred for this project are the potential for bugs to reach pro
 | 11/06/2020  | Do mock demo  | All Team Members  | TBA  |
 | ""  |   |   |   |
 | Week of Nov. 09  |   |   |   |
-| ""  |   |   |   |
-| ""  |   |   |   |
+| 11/10/2020  | Program Refinement  | All Team Members  | TBA  |
+|   |   |   |   |
 |Nov 13	| Showcase at MailChimp (via Zoom) |	All Team Members |
 
 
