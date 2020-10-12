@@ -49,7 +49,7 @@ Possible risks incurred for this project are the potential for bugs to reach pro
 | 10/19/2020  | Web application updates  | Jereka Mitchell  | 3 hours  |
 | 10/20/2020  | Load/Unit tests  | Rod Rodriguez  | 3 hours  |
 | 10/23/2020 | Setup Pipeline to intergrate github repo, to build and run sample tests; integrate cypress and test scripts from team | Dellius Alexander  | TBA  |
-| ""  |   |   |   |
+|   |   |   |   |
 | Week of Oct. 26  |   |   |   |
 | 10/26/2020  | Identifying changes committed and monitor their performance| Jereka Mitchell | 2 hours  |
 | 10/26/2020  | Automate tests in new environment  | Rod Rodriguez  | 3 hours  |
